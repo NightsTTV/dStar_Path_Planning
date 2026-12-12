@@ -1,2 +1,2 @@
 # dStar_Path_Planning
-This repository is a culmination of a project using the CoppeliaSim software. When ran correctly, the simulation uses a popular path planning algorithm named D* Lite, occupancy grids, and a free space assumption. For instructions on how to run this yourself using the same sensors in the analysis follow the README.
+This repository is a culmination of a project using the CoppeliaSim software. When ran properly, the simulation shows the robot using a popular path planning algorithm named D* Lite, occupancy grids, and whats known as a free space assumption. For instructions on how to run this yourself using the same sensors in the analysis follow the README. For an explanation of the results and project look in the docs for the anlysis. 
