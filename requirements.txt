@@ -1,0 +1,7 @@
+# Python packages for the interpreter CoppeliaSim uses (see docs/LOADING_THE_SCRIPT.md, Step 1)
+numpy        # used by src/drive_in_scene.py
+pyzmq        # used by CoppeliaSim to run Python scripts
+cbor2        # used by CoppeliaSim to run Python scripts
+
+# Only for analysis/plot_results.py (not needed to run the simulation)
+matplotlib
